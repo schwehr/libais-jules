@@ -2,3 +2,7 @@ build/
 libais.egg-info/
 __pycache__/
 *.pyc
+*.so
+.venv/
+.pytest_cache/
+.coverage
